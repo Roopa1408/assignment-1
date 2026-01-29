@@ -1,0 +1,67 @@
+index.html
+style.css
+script.js(if any)
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Details Form</title>
+<style>
+  body {
+    font-family: sans-serif;
+  }
+  .form-container {
+    border: 1px solid #ccc;
+    padding: 20px;
+    width: 400px;
+  }
+  .form-container h3 {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+  }
+  .form-row {
+    margin-bottom: 10px;
+  }
+  .form-row label {
+    display: inline-block;
+    width: 120px;
+    text-align: left;
+  }
+  .form-row input[type="text"],
+  .form-row select,
+  .form-row input[type="date"] {
+    width: 250px;
+    padding: 5px;
+    border: 1px solid #ccc;
+  }
+</style>
+</head>
+<body>
+
+<div class="form-container">
+  <h3>Student Details:</h3>
+
+  <div class="form-row">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" value="StudentName">
+  </div>
+
+  <div class="form-row">
+    <label for="gender">Gender:</label>
+    <select id="gender" name="gender">
+      <option value="">Select your gender...</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+      <option value="other">Other</option>
+    </select>
+  </div>
+
+  <div class="form-row">
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob">
+  </div>
+
+</div>
+
+</body>
+</html>
